@@ -1,18 +1,23 @@
+
 # Hi, I'm Rihua! 👋
 
-**Data Scientist | Applied AI & Machine Learning | NLP • RAG • LLM Evaluation**
+**Data Scientist | Applied AI & Machine Learning**
 
-I build production-oriented data science, machine learning, and generative AI applications, with a focus on NLP, RAG retrieval systems, model/LLM evaluation, and reliable decision support. My work spans Python, SQL, PyTorch, Transformers, PostgreSQL/pgvector, FastAPI, cloud data platforms, and AI evaluation.
+Predictive Modeling · Statistical Inference · Experimentation · NLP · RAG
 
+I build rigorous, production-oriented data science, machine learning, and applied AI solutions. My work spans predictive modeling, time series forecasting, A/B testing, causal inference, NLP classification, and retrieval-augmented generation (RAG), with an emphasis on data quality, reliable model evaluation, and actionable business insights.
 ---
+
 
 ## 👩‍💻 About Me
 
-I'm Rihua Van Steenburgh, a Data Scientist focused on applied AI, machine learning, and NLP. I build and evaluate ML and generative AI applications spanning predictive modeling, retrieval, RAG, LLM evaluation, and data-driven decision support.
+I'm Rihua Steenburgh, a Data Scientist focused on statistical analysis, machine learning, and applied AI.
 
 I'm currently pursuing an M.S. in Information Technology with a Data Analytics concentration at Middle Georgia State University, expected December 2026.
 
-I also bring hands-on software development, cloud, and data engineering experience with FastAPI, PostgreSQL, AWS, Azure, Databricks, PySpark, dbt, and production-oriented data pipelines.
+My work combines statistical rigor, predictive modeling, and software engineering to solve real-world problems. I emphasize leakage-safe validation, reproducible experiments, reliable AI systems, and evidence-based decision-making.
+
+I also bring hands-on experience in full-stack development, cloud platforms, and data engineering, enabling me to build end-to-end data and AI solutions.
 
 
 ---
