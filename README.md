@@ -86,18 +86,18 @@ S3, Redshift Serverless, SQL, and dbt with data-quality tests,
 CI checks, runbooks, and cloud execution proof.
 
 ---
+## 💼 Skills & Focus Areas
 
-## 🧰 Skills & 🔎 Focus Areas
+- **Programming & Data Analysis:** Python, SQL, R, pandas, NumPy, Power BI, Exploratory Data Analysis, Data Visualization
+- **Statistics & Experimentation:** Statistical Inference, Hypothesis Testing, Confidence Intervals, A/B Testing, Causal Inference, Monte Carlo Simulation
+- **Machine Learning:** scikit-learn, Regression, Classification, Random Forest, XGBoost, Feature Engineering, Predictive Modeling, Time Series Forecasting
+- **Applied AI & NLP:** PyTorch, Transformers, DistilBERT, LLMs, RAG, Embeddings, Hybrid Retrieval, PostgreSQL/pgvector
+- **Model & AI Evaluation:** Leakage-Safe Validation, Temporal Validation, Backtesting, MAE, RMSE, Macro F1, Retrieval Evaluation, Error Analysis, Abstention
+- **Data & Cloud Engineering:** AWS, Azure, Databricks, PySpark, dbt, Data Pipelines, Data Quality
+- **Software Engineering:** FastAPI, Next.js, Git, Docker, pytest, GitHub Actions, REST APIs, CI/CD
+---
 
-- **Data Science & Machine Learning:** Python, SQL, pandas, scikit-learn, PyTorch, Transformers, NLP, predictive modeling, statistical analysis
-- **Applied AI & RAG:** LLM applications, embeddings, PostgreSQL/pgvector, hybrid retrieval, RRF, grounded generation, citation validation
-- **Model & LLM Evaluation:** Macro F1, model comparison, leakage-safe validation, temporal validation, retrieval evaluation, error/failure analysis, abstention
-- **Data & Cloud Engineering:** AWS, Azure, Databricks, PySpark, dbt, SQL, data pipelines, data quality
-- **Software & Production:** FastAPI, Docker, GitHub Actions, testing, APIs, CI/CD
-
-
-
-### 📫 Connect With Me
+## 📫 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/rihua/)
 - 🌐 [Portfolio](https://rihua.dev/)
