@@ -6,6 +6,7 @@
 Predictive Modeling · Statistical Inference · Experimentation · NLP · RAG
 
 I build rigorous, production-oriented data science, machine learning, and applied AI solutions. My work spans predictive modeling, time series forecasting, A/B testing, causal inference, NLP classification, and retrieval-augmented generation (RAG), with an emphasis on data quality, reliable model evaluation, and actionable business insights.
+
 ---
 
 
