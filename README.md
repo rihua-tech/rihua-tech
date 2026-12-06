@@ -25,6 +25,28 @@ I also bring hands-on experience in full-stack development, cloud platforms, and
 
 
 ## 🚀 Featured Projects
+### [Seattle Building Permit Analytics](https://github.com/rihua-tech/permit-processing-analytics)
+
+Predictive machine learning and time series forecasting for municipal permit processing and operational planning.
+
+- Audited a dataset of 194,564 Seattle building permit records.
+- Compared regression models using chronological validation and leakage-prevention safeguards.
+- Reduced processing-time holdout MAE by 14.0% versus a permit-type median baseline.
+- Reduced weekly application forecasting MAE by 25.7% versus a seasonal naive baseline across a 52-week rolling backtest.
+- Documented model limitations, appropriate use cases, and operational recommendations.
+
+**Tech:** Python, pandas, scikit-learn, Ridge Regression, Random Forest, XGBoost, Feature Engineering, Time Series Forecasting, pytest
+
+### [Hillstrom Marketing A/B/n Testing & Causal Impact Analysis](https://github.com/rihua-tech/hillstrom-ab-testing)
+
+Statistical experimentation and causal impact analysis of a randomized email marketing campaign involving 64,000 customers.
+
+- Conducted sample ratio mismatch and covariate balance checks to assess experiment integrity.
+- Estimated treatment effects using hypothesis testing, confidence intervals, and Holm correction.
+- Validated statistical methods through Monte Carlo simulations with 2,000 replications per scenario.
+- Conducted break-even and sensitivity analyses to support campaign decisions.
+
+**Tech:** Python, SQL, pandas, SciPy, statsmodels, Statistical Inference, A/B Testing, Causal Inference, Monte Carlo Simulation
 
 ### [Financial Complaint Auto-Routing with NLP](https://github.com/rihua-tech/financial-complaint-auto-routing-nlp)
 
@@ -47,6 +69,9 @@ Hosted, non-production hybrid RAG application for grounded NYC 311 documentation
 - Includes retrieval experiments, failure analysis, and a hosted Vercel → Render → Neon application path
 
 **Tech:** Python, PostgreSQL, pgvector, embeddings, vector search, RAG, Streamlit, Docker, pytest, GitHub Actions
+
+
+## Additional Data Engineering Projects
 
 ### [NYC 311 Service Requests Lakehouse](https://github.com/rihua-tech/nyc-311-service-requests-lakehouse)
 
