@@ -4,7 +4,9 @@
 
 Predictive Modeling · Statistics & Experimentation · NLP · LLM Applications & RAG
 
-I'm a graduate student in Information Technology (Data Analytics) at Middle Georgia State University, with an expected graduation in December 2026. I combine statistics, machine learning, and full-stack engineering to solve analytical problems and build end-to-end AI applications. My focus is reliable evaluation, reproducible workflows, and actionable business insights.
+I hold an M.S. in Information Technology (Data Analytics) from Middle Georgia State University (December 2026). I combine statistics, machine learning, and full-stack engineering to solve real-world problems and build end-to-end AI applications. My focus is on rigorous evaluation, reproducible workflows, and actionable business insights.
+
+I'm open to opportunities in Data Science and Applied AI Engineering.
 
 [Portfolio](https://rihua.dev/) · [LinkedIn](https://www.linkedin.com/in/rihua/)
 
